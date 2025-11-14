@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game</title>
+    <style>
+        .dis{
+            margin: 0px;
+         align-items: center;
+         justify-content: center;
+         height: 100vh;
+         width: 100vh;
+        max-width: fit-content;
+        margin-left: auto;
+        margin-right: auto;         
+        }
+        .container{
+            max-width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .card{
+            margin-left: 10px;
+            margin-top: 10px;
+            background-color: rgb(66, 72, 187);
+            height: 370px;
+            width: 500px;
+            display: flex;
+            border-radius: 3px;
+            max-width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .circle{
+            height: 50px;
+            width: 50px;
+            background-color: rgb(227, 227, 227);
+            border-radius: 50%;
+            margin: 10px;
+        }
+        .btn{
+            background-color: rgb(66, 72, 187);
+            color: rgb(232, 238, 242);
+            border-radius: 5px;
+            max-width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+            margin-left: 13px;
+            margin-right: 13px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .heading{
+            max-width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body class="dis">
+    
+<div class ="container">
+    <h3 class="heading" id="heading">Red's Turn</h3>
+    <div class = "card" id = "card">
+        <div class="one">
+            <div class="circle" id = "one6"></div>
+            <div class="circle" id = "one5"></div>
+            <div class="circle" id = "one4"></div>
+            <div class="circle" id = "one3"></div>
+            <div class="circle" id = "one2"></div>
+            <div class="circle" id = "one1"></div>
+        </div>
+        <div class="two">
+            <div class="circle" id = "two6"></div>
+            <div class="circle" id = "two5"></div>
+            <div class="circle" id = "two4"></div>
+            <div class="circle" id = "two3"></div>
+            <div class="circle" id = "two2"></div>
+            <div class="circle" id = "two1"></div>
+        </div>
+        <div class="three">
+            <div class="circle" id = "three6"></div>
+            <div class="circle" id = "three5"></div>
+            <div class="circle" id = "three4"></div>
+            <div class="circle" id = "three3"></div>
+            <div class="circle" id = "three2"></div>
+            <div class="circle" id = "three1"></div>
+        </div>
+        <div class="four">
+            <div class="circle" id = "four6"></div>
+            <div class="circle" id = "four5"></div>
+            <div class="circle" id = "four4"></div>
+            <div class="circle" id = "four3"></div>
+            <div class="circle" id = "four2"></div>
+            <div class="circle" id = "four1"></div>
+        </div>
+        <div class="five">
+            <div class="circle" id = "five6"></div>
+            <div class="circle" id = "five5"></div>
+            <div class="circle" id = "five4"></div>
+            <div class="circle" id = "five3"></div>
+            <div class="circle" id = "five2"></div>
+            <div class="circle" id = "five1"></div>
+        </div>
+        <div class="six">
+            <div class="circle" id = "six6"></div>
+            <div class="circle" id = "six5"></div>
+            <div class="circle" id = "six4"></div>
+            <div class="circle" id = "six3"></div>
+            <div class="circle" id = "six2"></div>
+            <div class="circle" id = "six1"></div>
+        </div>
+    </div>
+
+<button class="btn" onclick="myFunction1()" id = "btn1">Drop</button>
+<button class="btn" onclick="myFunction2()" id = "btn2">Drop</button>
+<button class="btn" onclick="myFunction3()" id = "btn3">Drop</button>
+<button class="btn" onclick="myFunction4()" id = "btn4">Drop</button>
+<button class="btn" onclick="myFunction5()" id = "btn5">Drop</button>
+<button class="btn" onclick="myFunction6()" id = "btn6">Drop</button>
+</div>
+</body>
+<script>
+    const rows = 6;
+    const cols = 6;
+    let current = true;
+    let arr1 = [];
+    let arr2 = [];
+    let arr3 = [];
+    let arr4 = [];
+    let arr5 = [];
+    let arr6 = [];
+
+    function myFunction1(){
+        arr1.push(current);
+        if(current){
+            document.getElementById(`one${arr1.length}`).style.backgroundColor = "red";
+            current = current ? false : true;
+        }
+        else {
+            document.getElementById(`one${arr1.length}`).style.backgroundColor = "yellow";
+            current = current ? false : true;
+        }
+        document.getElementById(`heading`).textContent = `${current ? "Red's" :"Yellow's" } Turn`;
+    }
+    function myFunction2(){
+        arr2.push(current);
+        if(current){
+            document.getElementById(`two${arr2.length}`).style.backgroundColor = "red";
+            current = current ? false : true;
+        }
+        else {
+            document.getElementById(`two${arr2.length}`).style.backgroundColor = "yellow";
+            current = current ? false : true;
+        }
+        document.getElementById(`heading`).textContent = `${current ? "Red's" :"Yellow's" } Turn`;
+    }
+    function myFunction3(){
+        arr3.push(current);
+        if(current){
+            document.getElementById(`three${arr3.length}`).style.backgroundColor = "red";
+            current = current ? false : true;
+        }
+        else {
+            document.getElementById(`three${arr3.length}`).style.backgroundColor = "yellow";
+            current = current ? false : true;
+        }
+        document.getElementById(`heading`).textContent = `${current ? "Red's" :"Yellow's" } Turn`;
+    }
+    function myFunction4(){
+        arr4.push(current);
+        if(current){
+            document.getElementById(`four${arr4.length}`).style.backgroundColor = "red";
+            current = current ? false : true;
+        }
+        else {
+            document.getElementById(`four${arr4.length}`).style.backgroundColor = "yellow";
+            current = current ? false : true;
+        }
+        document.getElementById(`heading`).textContent = `${current ? "Red's" :"Yellow's" } Turn`;
+    }
+    function myFunction5(){
+        arr5.push(current);
+        if(current){
+            document.getElementById(`five${arr5.length}`).style.backgroundColor = "red";
+            current = current ? false : true;
+        }
+        else {
+            document.getElementById(`five${arr5.length}`).style.backgroundColor = "yellow";
+            current = current ? false : true;
+        }
+        document.getElementById(`heading`).textContent = `${current ? "Red's" :"Yellow's" } Turn`;
+    }
+    function myFunction6(){
+        arr6.push(current);
+        if(current){
+            document.getElementById(`six${arr6.length}`).style.backgroundColor = "red";
+            current = current ? false : true;
+            
+        }
+        else {
+            document.getElementById(`six${arr6.length}`).style.backgroundColor = "yellow";
+            current = current ? false : true;
+        }
+        document.getElementById(`heading`).textContent = `${current ? "Red's" :"Yellow's" } Turn`;
+    }
+    function check(){
+
+    }
+</script>
+</html>
